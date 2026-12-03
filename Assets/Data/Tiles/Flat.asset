@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3015f56ec5f60641995affa4c40afc8, type: 3}
+  m_Name: Flat
+  m_EditorClassIdentifier: Assembly-CSharp::TheRoofer.TileDefinition
+  displayName: Tuile plate
+  description: "Profil plat.\nCe mod\xE8le ne correspond pas aux tuiles galb\xE9es de cette toiture."
+  visualPrefab: {fileID: 0}
+  material: {fileID: 2100000, guid: e50324b2d46f8d0439f48e60c045fad7, type: 2}
